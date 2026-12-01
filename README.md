@@ -32,6 +32,16 @@ Dados educacionais podem ser utilizados para compreender características de est
 
 A análise será orientada por perguntas claras, evitando a criação de gráficos ou cálculos sem uma finalidade analítica definida.
 
+## Conjunto de dados
+
+O projeto utiliza o conjunto **Student Performance**, disponibilizado pelo UCI Machine Learning Repository.
+
+Os dados representam estudantes do ensino secundário de duas escolas portuguesas e incluem notas, características demográficas, informações familiares, hábitos de estudo e aspectos da vida escolar.
+
+A análise utilizará inicialmente o arquivo `student-por.csv`, relacionado ao desempenho na disciplina de Língua Portuguesa.
+
+A documentação detalhada da fonte, das variáveis e dos cuidados de interpretação está disponível em `dados/README.md`.
+
 ## Perguntas iniciais
 
 As perguntas definitivas serão ajustadas depois da escolha e do diagnóstico do conjunto de dados.
