@@ -1,0 +1,17 @@
+pandas
+numpy
+matplotlib
+seaborn
+jupyterlab
+ipykernel
+
+--------
+
+pandas: leitura, limpeza e análise dos dados;
+numpy: operações numéricas;
+matplotlib: criação de gráficos;
+seaborn: visualizações estatísticas;
+jupyterlab: execução dos notebooks;
+ipykernel: disponibilização do ambiente como kernel nos notebooks.
+
+--------
